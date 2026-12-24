@@ -3,7 +3,7 @@
         Oi, eu sou o Miguel!
 </h1>
 
-<h3 align="center">Desenvolvedor Full Stack | Java • Angular</h3>
+<h3 align="center">Desenvolvedor Full Stack | Java • Angular • C#</h3>
 
 ---
 
@@ -26,10 +26,10 @@
 <img src="https://skillicons.dev/icons?i=angular,react,vue,html,css" />
 
 #### 🗄️ Banco de Dados  
-<img src="https://skillicons.dev/icons?i=postgresql,mysql,sqlite,supabase" />
+<img src="https://skillicons.dev/icons?i=postgresql,mysql,sqlite,supabase" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" />
 
 #### ☁️ Ferramentas e Plataformas  
-<img src="https://skillicons.dev/icons?i=docker,rabbitmq,aws,gcp,git" />
+<img src="https://skillicons.dev/icons?i=docker,rabbitmq,aws,azure,gcp,git" />
 
 ---
 
@@ -43,7 +43,7 @@
 ### 🌱 O que estou estudando agora
 
 - 🔸 Quarkus
-- 🔸 Microsserviços e arquitetura limpa
+- 🔸 Engenharia de software com IA
 - 🔸 Boas práticas de DevOps com Docker
 
 ---
