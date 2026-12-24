@@ -48,6 +48,13 @@
 
 ---
 
+### 👨🏻‍💻 O que estou desenvolvendo agora
+
+- 🔸 Jogo mobile de texto
+- 🔸 Aplicativos utilitários pessoais
+
+---
+
 ### 📫 Contato
 
 📧 **E-mail:** [miguelmarsico2005@gmail.com](mailto:miguelmarsico2005@gmail.com)
